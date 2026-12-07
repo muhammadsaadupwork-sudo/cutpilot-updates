@@ -4,7 +4,7 @@
 
 ## Download (free)
 
-Get the newest version from **[Releases](https://github.com/muhammadsaadupwork-sudo/cutpilot-updates/releases/latest)**: download `CutPilot-x.y.z-Windows.zip`, unzip it, run `Install CutPilot.bat`, then open Premiere Pro > Window > Extensions > CutPilot.
+**[Download CutPilot for Windows](https://github.com/muhammadsaadupwork-sudo/cutpilot-updates/releases/latest/download/CutPilot-Setup-Windows.zip)** – unzip it, run `Install CutPilot.bat`, then open Premiere Pro > Window > Extensions > CutPilot.
 
 Every new install gets a **7-day free trial of everything**. CutPilot updates itself automatically.
 
@@ -20,7 +20,7 @@ Every new install gets a **7-day free trial of everything**. CutPilot updates it
 
 ## What is in this repository
 
-- **Releases** – each release has `latest.json` and `cutpilot-app-<version>.zip` (signed by the CutPilot release key, used for automatic updates) and the installer `CutPilot-<version>-Windows.zip`.
+- **Releases** – the installer `CutPilot-Setup-Windows.zip`, plus the encrypted, signed update package and `latest.json` that installed copies use to update themselves.
 - `access.json` – plan settings read by installed copies (turned-off keys, free-for-everyone switch, payment details).
 
 Questions: muhammadsaadupwork@gmail.com
