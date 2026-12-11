@@ -1,4 +1,6 @@
-# CutPilot
+# EditBrisk
+
+**Rename notice:** CutPilot is now EditBrisk. The current download still uses the old name.
 
 **AI editing assistant for Adobe Premiere Pro (Windows).** Rough cuts, captions, podcasts, highlights, animations, reframing, clean audio and more, right inside Premiere Pro.
 
